@@ -1,4 +1,4 @@
-# Algorithmic Trading with the Fama-French Three and Five-Factor Models
+# Fama-French Three and Five-Factor Models
 ![Algo](https://cdn.corporatefinanceinstitute.com/assets/fama-french-three-factor-model02.png)
 
 This project set out to examine the Fama-French Three and Five-Factor Models in order to determine which model resulted in the greatest profit.  First, a brief background on the Fama-French model (information obtained from https://www.investopedia.com/terms/f/famaandfrenchthreefactormodel.asp): 
